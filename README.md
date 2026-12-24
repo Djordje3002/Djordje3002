@@ -1,6 +1,10 @@
 ![Djordje Kartaljevic — AI engineering, full-stack products and iOS](./orbital.svg)
 
-I build AI tools, web products and iOS apps in Serbia. I like working on decisions you can inspect, from the policy behind a support answer to the route an electric van takes.
+**AI Engineering · Full Stack · iOS**
+
+I’m Djordje, a developer in Serbia. I build tools that show how they reached a decision, web apps that handle long-running jobs, and native iOS experiences.
+
+[Selected work](#selected-work) · [Live 3D demos](#03--creative-development--3d) · [Learning resources](#learning-resources)
 
 [LinkedIn](https://www.linkedin.com/in/djordjekartaljevic/) · [Vasiona](https://vasiona.it.com) · [LoveGift](https://lovegift.love/) · [All public repositories](https://github.com/Djordje3002?tab=repositories&type=public)
 
@@ -12,58 +16,58 @@ I build AI tools, web products and iOS apps in Serbia. I like working on decisio
 
 ### [Casebook](https://github.com/Djordje3002/Casebook)
 
-A support assistant that cites exact policy passages and pauses for human review. Changing a policy invalidates an outstanding approval.
+Review a support draft against the exact policy it cites. Editing that policy invalidates an outstanding approval.
 
-`Python` `SQLite` `Retrieval`
+<sub>Python · SQLite · Retrieval</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [FleetMind](https://github.com/Djordje3002/FleetMind)
-
-Replay a shift in demand and see why a fixed dispatch planner loses to a greedy strategy. A Bayesian update recovers the advantage in simulation.
-
-`Planning` `Monte Carlo` `Simulation`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
 ### [TerrainLab](https://github.com/Djordje3002/TerrainLab)
 
-A neural network repairs gaps in elevation maps. Rotate the terrain and compare its predictions against interpolation and measured heights.
+Inspect missing terrain in a 3D viewer. On 20 held-out tiles, the CNN averaged 16.47 m of error against 18.87 m for interpolation.
 
-`PyTorch` `Spatial validation`
-
-</td>
-<td valign="top">
-
-### [TraceForge](https://github.com/Djordje3002/traceforge)
-
-An agent reliability lab for injecting faults, replaying traces and checking the final state after a tool fails.
-
-`AI agents` `Evaluation`
+<sub>PyTorch · Geospatial ML</sub>
 
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
+
+### [Audiobook Pipeline](https://github.com/Djordje3002/audiobook_pipeline)
+
+Follow a recording through transcription, translation and narration, with background jobs for long-running work.
+
+<sub>Flask · React · Redis</sub>
+
+</td>
+<td width="50%" valign="top">
 
 ### [Aether CRM](https://github.com/Djordje3002/Aether-CRM)
 
-An interactive CRM design study with particle sculptures, animated deal streams and a rotating company globe. [Explore the workspace ↗](https://djordje3002.github.io/Aether-CRM/#orbs)
+Explore an animated CRM concept with particle sculptures and a rotating globe. [Try Workspace ↗](https://djordje3002.github.io/Aether-CRM/#orbs)
 
-`Creative coding` `Motion`
+<sub>Motion · Data visualization</sub>
 
 </td>
-<td valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### [TihiHeroj](https://github.com/Djordje3002/TihiHeroj)
 
-An iOS prototype that explores privacy and accessibility through guided reporting, multilingual content and carefully paced forms.
+An iOS prototype for guided reporting, with multilingual content and step-by-step forms for sensitive information.
 
-`SwiftUI` `Firebase`
+<sub>SwiftUI · Firebase</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [BetterRest](https://github.com/Djordje3002/BetterRestIOS)
+
+Adjust wake time, sleep and coffee intake in a SwiftUI demo that uses an on-device model to suggest a bedtime.
+
+<sub>SwiftUI · Core ML</sub>
 
 </td>
 </tr>
@@ -81,7 +85,18 @@ An iOS prototype that explores privacy and accessibility through guided reportin
 
 ### 03 — Creative Development & 3D
 
-[Aether CRM](https://github.com/Djordje3002/Aether-CRM) · [Cove](https://github.com/Djordje3002/Cove) · [Backyard3D](https://github.com/Djordje3002/Backyard3D) · [Fluxline](https://github.com/Djordje3002/Fluxline) · [Solco3D](https://github.com/Djordje3002/Solco3D) · [Alder Kitchens](https://github.com/Djordje3002/AlderKitchens) · [Vela3D](https://github.com/Djordje3002/Vela3D) · [Airplane3D](https://github.com/Djordje3002/Airplane3D)
+These eight projects are hosted on GitHub Pages. **Open a live demo** to try the interactions in your browser.
+
+| Live demo | Try this | Source |
+|---|---|---|
+| [Aether CRM ↗](https://djordje3002.github.io/Aether-CRM/) | Open Workspace and switch between Orbs, Relay, Studio and Atlas. | [Aether-CRM](https://github.com/Djordje3002/Aether-CRM) |
+| [Cove ↗](https://djordje3002.github.io/Cove/) | Tap the water, then switch the lighting from day to dusk. | [Cove](https://github.com/Djordje3002/Cove) |
+| [Backyard3D ↗](https://djordje3002.github.io/Backyard3D/) | Change an outdoor layout and compare materials. | [Backyard3D](https://github.com/Djordje3002/Backyard3D) |
+| [Fluxline ↗](https://djordje3002.github.io/Fluxline/) | Play the 52-second motion reel and follow the pipes. | [Fluxline](https://github.com/Djordje3002/Fluxline) |
+| [Auvren Residences ↗](https://djordje3002.github.io/Solco3D/) | Scroll through an architectural tour of Los Angeles. | [Solco3D](https://github.com/Djordje3002/Solco3D) |
+| [Orlo Kitchens ↗](https://djordje3002.github.io/AlderKitchens/) | Browse the animated kitchen gallery. | [AlderKitchens](https://github.com/Djordje3002/AlderKitchens) |
+| [Marea Homes ↗](https://djordje3002.github.io/Vela3D/) | Rotate the coastal home model. | [Vela3D](https://github.com/Djordje3002/Vela3D) |
+| [Aeris ↗](https://djordje3002.github.io/Airplane3D/) | Scroll from the runway into the aircraft cabin. | [Airplane3D](https://github.com/Djordje3002/Airplane3D) |
 
 ### 04 — iOS & Mobile
 
@@ -89,7 +104,7 @@ An iOS prototype that explores privacy and accessibility through guided reportin
 
 ### 05 — Full-Stack Products
 
-[LoveGift](https://lovegift.love/) · [TripMate](https://github.com/Djordje3002/TripMate) · [Audiobook Pipeline](https://github.com/Djordje3002/audiobook_pipeline)
+[LoveGift](https://lovegift.love/) · [TripMate case study](https://github.com/Djordje3002/TripMate) · [Audiobook Pipeline](https://github.com/Djordje3002/audiobook_pipeline)
 
 ### 06 — Databases & Data Engineering
 
