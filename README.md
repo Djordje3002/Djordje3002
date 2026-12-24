@@ -95,6 +95,19 @@ An iOS prototype that explores privacy and accessibility through guided reportin
 
 [SQL learning projects](https://github.com/Djordje3002/database-sql-learning) · [SwiftingIO seed data](https://github.com/Djordje3002/SwiftingIO-JSON)
 
+## Learning resources
+
+Six self-study courses with examples, practice problems and project briefs. The English guides include a Serbian starting point. Each new track pairs a set of exercises with reference implementations and automated checks.
+
+| Course | What to build or practice |
+|---|---|
+| [Python Engineering](https://github.com/Djordje3002/python-engineering-learning) | Parse CSV logs, group records and test a command-line report |
+| [Databases & SQL](https://github.com/Djordje3002/database-sql-learning) | Query a library store, test data quality and explore analytics |
+| [AI & Agents](https://github.com/Djordje3002/ai-agents-learning) | Search a state space, update beliefs and design a reviewable assistant |
+| [Machine Learning](https://github.com/Djordje3002/machine-learning-foundations) | Fit models from scratch and measure errors when data shifts |
+| [Full-Stack Web](https://github.com/Djordje3002/full-stack-web-learning) | Connect an accessible browser UI to a Node.js API and SQLite |
+| [Competitive Programming](https://github.com/Djordje3002/competitive-programming-learning) | Trace algorithms, practice CSES problems and try a timed contest |
+
 ---
 
 **Core tools** · Python, PyTorch, TypeScript, React, Next.js, Swift, SwiftUI, PostgreSQL, Firebase and Redis.
