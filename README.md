@@ -89,14 +89,14 @@ Adjust wake time, sleep and coffee intake in a SwiftUI demo that uses an on-devi
 
 ### 03 — Creative Development & 3D
 
-Explore **12 projects** on GitHub Pages. Pick a demo or open its repository for the technical walkthrough.
+Explore **14 projects** on GitHub Pages. Pick a demo or open its repository for the technical walkthrough.
 
 | Live demo | Try this | Repository |
 |---|---|---|
 | [Aether CRM ↗](https://djordje3002.github.io/Aether-CRM/) | Open Workspace and switch between Orbs, Relay, Studio and Atlas. | [Aether-CRM](https://github.com/Djordje3002/Aether-CRM) |
 | [Cove ↗](https://djordje3002.github.io/Cove/) | Tap the water, then switch the lighting from day to dusk. | [Cove](https://github.com/Djordje3002/Cove) |
 | [Backyard3D ↗](https://djordje3002.github.io/Backyard3D/) | Change an outdoor layout and compare materials. | [Backyard3D](https://github.com/Djordje3002/Backyard3D) |
-| [Fluxline ↗](https://djordje3002.github.io/Fluxline/) | Play the 52-second motion reel and follow the pipes. | [Fluxline](https://github.com/Djordje3002/Fluxline) |
+| [Rillway ↗](https://djordje3002.github.io/Fluxline/) | Play the 52-second reel or jump between eight chapters of a late-night repair. | [Fluxline](https://github.com/Djordje3002/Fluxline) |
 | [Auvren Residences ↗](https://djordje3002.github.io/Solco3D/) | Scroll through an architectural tour of Los Angeles. | [Solco3D](https://github.com/Djordje3002/Solco3D) |
 | [Orlo Kitchens ↗](https://djordje3002.github.io/AlderKitchens/) | Browse the animated kitchen gallery. | [AlderKitchens](https://github.com/Djordje3002/AlderKitchens) |
 | [Marea Homes ↗](https://djordje3002.github.io/Vela3D/) | Rotate the coastal home model. | [Vela3D](https://github.com/Djordje3002/Vela3D) |
@@ -105,6 +105,8 @@ Explore **12 projects** on GitHub Pages. Pick a demo or open its repository for 
 | [Harborline ↗](https://djordje3002.github.io/Harborline/) | Orbit the container terminal and trace a shipping route. | [Harborline](https://github.com/Djordje3002/Harborline) |
 | [Arden ↗](https://djordje3002.github.io/Arden/) | Scrub through 240 days of construction at Casa Oliva. | [Arden](https://github.com/Djordje3002/Arden) |
 | [Villa Sola ↗](https://djordje3002.github.io/Villa3D/) | Open the glass façade and tour the villa from the living room to the pool. | [Villa3D](https://github.com/Djordje3002/Villa3D) |
+| [Lunara Kej ↗](https://djordje3002.github.io/Lunara3D/) | Pick a floor, enter the apartment and explore the furnished rooms. | [Lunara3D](https://github.com/Djordje3002/Lunara3D) |
+| [Voltpath ↗](https://djordje3002.github.io/Voltpath/) | Change the refund amount to see when the workflow asks finance for approval. | [Voltpath](https://github.com/Djordje3002/Voltpath) |
 
 ### 04 — iOS & Mobile
 
