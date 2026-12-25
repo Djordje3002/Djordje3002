@@ -89,25 +89,40 @@ Adjust wake time, sleep and coffee intake in a SwiftUI demo that uses an on-devi
 
 ### 03 — Creative Development & 3D
 
-Explore **15 projects** on GitHub Pages. Pick a demo or open its repository for the technical walkthrough.
+Explore **18 live demos** on GitHub Pages. Each project links to its public repository.
+
+#### Interactive simulations
 
 | Live demo | Try this | Repository |
 |---|---|---|
-| [Aether CRM ↗](https://djordje3002.github.io/Aether-CRM/) | Open Workspace and switch between Orbs, Relay, Studio and Atlas. | [Aether-CRM](https://github.com/Djordje3002/Aether-CRM) |
-| [Cove ↗](https://djordje3002.github.io/Cove/) | Tap the water, then switch the lighting from day to dusk. | [Cove](https://github.com/Djordje3002/Cove) |
-| [Backyard3D ↗](https://djordje3002.github.io/Backyard3D/) | Change an outdoor layout and compare materials. | [Backyard3D](https://github.com/Djordje3002/Backyard3D) |
+| [Northstack ↗](https://djordje3002.github.io/Northstack-Demo/) | Trace a network packet or simulate a switch to backup generators. | [Northstack-Demo](https://github.com/Djordje3002/Northstack-Demo) |
+| [Acreon ↗](https://djordje3002.github.io/Acreon3D/) | Compare crop yields across nine fields, then start irrigation. | [Acreon3D](https://github.com/Djordje3002/Acreon3D) |
+| [ParcelRun ↗](https://djordje3002.github.io/ParcelRun-Demo/) | Track **PR-2048** from the factory to a doorstep in Denver. | [ParcelRun-Demo](https://github.com/Djordje3002/ParcelRun-Demo) |
+| [Truck3D ↗](https://djordje3002.github.io/Truck3D-Demo/) | Track **IW-8044** and locate truck **TRK-114** at dock **D02**. | [Truck3D-Demo](https://github.com/Djordje3002/Truck3D-Demo) |
+| [Harborline ↗](https://djordje3002.github.io/Harborline/) | Orbit the Rotterdam terminal and watch cranes unload a container ship. | [Harborline](https://github.com/Djordje3002/Harborline) |
+
+#### Architecture & outdoor design
+
+| Live demo | Try this | Repository |
+|---|---|---|
+| [Villa Sola ↗](https://djordje3002.github.io/Villa3D/) | Open the glass façade and follow the five-stop tour to the pool. | [Villa3D](https://github.com/Djordje3002/Villa3D) |
+| [Lunara Kej ↗](https://djordje3002.github.io/Lunara3D/) | Select a floor and step inside a Belgrade apartment. The controls are in Serbian. | [Lunara3D](https://github.com/Djordje3002/Lunara3D) |
+| [Arden ↗](https://djordje3002.github.io/Arden/) | Scrub through 240 days as a line drawing becomes a finished villa. | [Arden](https://github.com/Djordje3002/Arden) |
+| [Auvren Residences ↗](https://djordje3002.github.io/Solco3D/) | Scroll from the Westwood skyline through a tower façade into a living room. | [Solco3D](https://github.com/Djordje3002/Solco3D) |
+| [Orlo Kitchens ↗](https://djordje3002.github.io/AlderKitchens/) | Rotate the kitchen to lower the nearest walls, then redesign the island. | [AlderKitchens](https://github.com/Djordje3002/AlderKitchens) |
+| [Marea Homes ↗](https://djordje3002.github.io/Vela3D/) | Customize a coastal home and export a brief with your chosen camera angle. | [Vela3D](https://github.com/Djordje3002/Vela3D) |
+| [Cove ↗](https://djordje3002.github.io/Cove/) | Reshape the pool, then replay its construction from another angle. | [Cove](https://github.com/Djordje3002/Cove) |
+| [Backyard3D ↗](https://djordje3002.github.io/Backyard3D/) | Change a garden path, switch to the driveway and return to your design. | [Backyard3D](https://github.com/Djordje3002/Backyard3D) |
+
+#### Aviation, motion & product design
+
+| Live demo | Try this | Repository |
+|---|---|---|
+| [Veyra Aviation ↗](https://djordje3002.github.io/VeyraAviation/) | Open the shade, explore the cabin plan and trace routes on the globe. | [VeyraAviation](https://github.com/Djordje3002/VeyraAviation) |
+| [Aeris ↗](https://djordje3002.github.io/Airplane3D/) | Choose a jet, watch it take off and fly through a window into the cabin. | [Airplane3D](https://github.com/Djordje3002/Airplane3D) |
+| [Aether CRM ↗](https://djordje3002.github.io/Aether-CRM/) | Switch from the contact map to a board to inspect the same deals. | [Aether-CRM](https://github.com/Djordje3002/Aether-CRM) |
+| [Voltpath ↗](https://djordje3002.github.io/Voltpath/) | Change the refund amount to see when finance approval is required. | [Voltpath](https://github.com/Djordje3002/Voltpath) |
 | [Rillway ↗](https://djordje3002.github.io/Fluxline/) | Play the 52-second reel or jump between eight chapters of a late-night repair. | [Fluxline](https://github.com/Djordje3002/Fluxline) |
-| [Auvren Residences ↗](https://djordje3002.github.io/Solco3D/) | Scroll through an architectural tour of Los Angeles. | [Solco3D](https://github.com/Djordje3002/Solco3D) |
-| [Orlo Kitchens ↗](https://djordje3002.github.io/AlderKitchens/) | Browse the animated kitchen gallery. | [AlderKitchens](https://github.com/Djordje3002/AlderKitchens) |
-| [Marea Homes ↗](https://djordje3002.github.io/Vela3D/) | Rotate the coastal home model. | [Vela3D](https://github.com/Djordje3002/Vela3D) |
-| [Aeris ↗](https://djordje3002.github.io/Airplane3D/) | Scroll from the runway into the aircraft cabin. | [Airplane3D](https://github.com/Djordje3002/Airplane3D) |
-| [Veyra Aviation ↗](https://djordje3002.github.io/VeyraAviation/) | Fly through the clouds, reveal the cabin plan and trace routes on a rotating globe. | [VeyraAviation](https://github.com/Djordje3002/VeyraAviation) |
-| [Truck3D ↗](https://djordje3002.github.io/Truck3D-Demo/) | Track **IW-8044** and locate its truck in the 3D yard. | [Truck3D-Demo](https://github.com/Djordje3002/Truck3D-Demo) |
-| [Harborline ↗](https://djordje3002.github.io/Harborline/) | Orbit the container terminal and trace a shipping route. | [Harborline](https://github.com/Djordje3002/Harborline) |
-| [Arden ↗](https://djordje3002.github.io/Arden/) | Scrub through 240 days of construction at Casa Oliva. | [Arden](https://github.com/Djordje3002/Arden) |
-| [Villa Sola ↗](https://djordje3002.github.io/Villa3D/) | Open the glass façade and tour the villa from the living room to the pool. | [Villa3D](https://github.com/Djordje3002/Villa3D) |
-| [Lunara Kej ↗](https://djordje3002.github.io/Lunara3D/) | Pick a floor, enter the apartment and explore the furnished rooms. | [Lunara3D](https://github.com/Djordje3002/Lunara3D) |
-| [Voltpath ↗](https://djordje3002.github.io/Voltpath/) | Change the refund amount to see when the workflow asks finance for approval. | [Voltpath](https://github.com/Djordje3002/Voltpath) |
 
 ### 04 — iOS & Mobile
 
