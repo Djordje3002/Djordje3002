@@ -89,7 +89,7 @@ Adjust wake time, sleep and coffee intake in a SwiftUI demo that uses an on-devi
 
 ### 03 — Creative Development & 3D
 
-Explore **11 projects** on GitHub Pages. Pick a demo or open its repository for the technical walkthrough.
+Explore **12 projects** on GitHub Pages. Pick a demo or open its repository for the technical walkthrough.
 
 | Live demo | Try this | Repository |
 |---|---|---|
@@ -104,6 +104,7 @@ Explore **11 projects** on GitHub Pages. Pick a demo or open its repository for 
 | [Truck3D ↗](https://djordje3002.github.io/Truck3D-Demo/) | Track **IW-8044** and locate its truck in the 3D yard. | [Truck3D-Demo](https://github.com/Djordje3002/Truck3D-Demo) |
 | [Harborline ↗](https://djordje3002.github.io/Harborline/) | Orbit the container terminal and trace a shipping route. | [Harborline](https://github.com/Djordje3002/Harborline) |
 | [Arden ↗](https://djordje3002.github.io/Arden/) | Scrub through 240 days of construction at Casa Oliva. | [Arden](https://github.com/Djordje3002/Arden) |
+| [Villa Sola ↗](https://djordje3002.github.io/Villa3D/) | Open the glass façade and tour the villa from the living room to the pool. | [Villa3D](https://github.com/Djordje3002/Villa3D) |
 
 ### 04 — iOS & Mobile
 
