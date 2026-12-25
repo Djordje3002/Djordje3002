@@ -85,9 +85,9 @@ Adjust wake time, sleep and coffee intake in a SwiftUI demo that uses an on-devi
 
 ### 03 — Creative Development & 3D
 
-These eight projects are hosted on GitHub Pages. **Open a live demo** to try the interactions in your browser.
+Explore **14 projects** on GitHub Pages. Pick a demo or open its repository for the technical walkthrough.
 
-| Live demo | Try this | Source |
+| Live demo | Try this | Repository |
 |---|---|---|
 | [Aether CRM ↗](https://djordje3002.github.io/Aether-CRM/) | Open Workspace and switch between Orbs, Relay, Studio and Atlas. | [Aether-CRM](https://github.com/Djordje3002/Aether-CRM) |
 | [Cove ↗](https://djordje3002.github.io/Cove/) | Tap the water, then switch the lighting from day to dusk. | [Cove](https://github.com/Djordje3002/Cove) |
@@ -97,6 +97,12 @@ These eight projects are hosted on GitHub Pages. **Open a live demo** to try the
 | [Orlo Kitchens ↗](https://djordje3002.github.io/AlderKitchens/) | Browse the animated kitchen gallery. | [AlderKitchens](https://github.com/Djordje3002/AlderKitchens) |
 | [Marea Homes ↗](https://djordje3002.github.io/Vela3D/) | Rotate the coastal home model. | [Vela3D](https://github.com/Djordje3002/Vela3D) |
 | [Aeris ↗](https://djordje3002.github.io/Airplane3D/) | Scroll from the runway into the aircraft cabin. | [Airplane3D](https://github.com/Djordje3002/Airplane3D) |
+| [Truck3D ↗](https://djordje3002.github.io/Truck3D-Demo/) | Track **IW-8044** and locate its truck in the 3D yard. | [Truck3D-Demo](https://github.com/Djordje3002/Truck3D-Demo) |
+| [Harborline ↗](https://djordje3002.github.io/Harborline/) | Orbit the container terminal and trace a shipping route. | [Harborline](https://github.com/Djordje3002/Harborline) |
+| [Arden ↗](https://djordje3002.github.io/Arden/) | Scrub through 240 days of construction at Casa Oliva. | [Arden](https://github.com/Djordje3002/Arden) |
+| [TerrainLab ↗](https://djordje3002.github.io/TerrainLab/) | Rotate a ridge and compare the prediction with measured terrain. | [TerrainLab](https://github.com/Djordje3002/TerrainLab) |
+| [FleetMind ↗](https://djordje3002.github.io/FleetMind/) | Replay the same day with three dispatch strategies. | [FleetMind](https://github.com/Djordje3002/FleetMind) |
+| [Casebook ↗](https://djordje3002.github.io/Casebook/) | Preview the review console. Run Python locally to draft and approve replies. | [Casebook](https://github.com/Djordje3002/Casebook) |
 
 ### 04 — iOS & Mobile
 
