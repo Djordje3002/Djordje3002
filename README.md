@@ -79,13 +79,17 @@ Adjust wake time, sleep and coffee intake in a SwiftUI demo that uses an on-devi
 
 [Casebook](https://github.com/Djordje3002/Casebook) · [FleetMind](https://github.com/Djordje3002/FleetMind) · [TraceForge](https://github.com/Djordje3002/traceforge) · [Audiobook Pipeline](https://github.com/Djordje3002/audiobook_pipeline) · [IBM RAG & Agentic AI](https://github.com/Djordje3002/ibm-rag-agentic-ai-showcase) · [Real-Time Gender Fusion](https://github.com/Djordje3002/realtime-gender-fusion)
 
+[Replay a FleetMind dispatch shift ↗](https://djordje3002.github.io/FleetMind/) · [Preview the Casebook review console ↗](https://djordje3002.github.io/Casebook/) (full workflow requires local Python)
+
 ### 02 — Machine Learning
 
 [TerrainLab](https://github.com/Djordje3002/TerrainLab) · [ML portfolio](https://github.com/Djordje3002/ml-portfolio) · [Concrete strength MLOps](https://github.com/Djordje3002/concrete-strength-mlops) · [Digits CNN](https://github.com/Djordje3002/digits-cnn-lab) · [MovieLens](https://github.com/Djordje3002/movielens-recommender) · [Bike demand](https://github.com/Djordje3002/bike-demand-forecasting) · [SMS spam](https://github.com/Djordje3002/sms-spam-detector) · [Wine quality](https://github.com/Djordje3002/wine-quality-ml)
 
+[Explore TerrainLab in 3D ↗](https://djordje3002.github.io/TerrainLab/) · Compare predicted elevations with the measured terrain.
+
 ### 03 — Creative Development & 3D
 
-Explore **14 projects** on GitHub Pages. Pick a demo or open its repository for the technical walkthrough.
+Explore **11 projects** on GitHub Pages. Pick a demo or open its repository for the technical walkthrough.
 
 | Live demo | Try this | Repository |
 |---|---|---|
@@ -100,9 +104,6 @@ Explore **14 projects** on GitHub Pages. Pick a demo or open its repository for 
 | [Truck3D ↗](https://djordje3002.github.io/Truck3D-Demo/) | Track **IW-8044** and locate its truck in the 3D yard. | [Truck3D-Demo](https://github.com/Djordje3002/Truck3D-Demo) |
 | [Harborline ↗](https://djordje3002.github.io/Harborline/) | Orbit the container terminal and trace a shipping route. | [Harborline](https://github.com/Djordje3002/Harborline) |
 | [Arden ↗](https://djordje3002.github.io/Arden/) | Scrub through 240 days of construction at Casa Oliva. | [Arden](https://github.com/Djordje3002/Arden) |
-| [TerrainLab ↗](https://djordje3002.github.io/TerrainLab/) | Rotate a ridge and compare the prediction with measured terrain. | [TerrainLab](https://github.com/Djordje3002/TerrainLab) |
-| [FleetMind ↗](https://djordje3002.github.io/FleetMind/) | Replay the same day with three dispatch strategies. | [FleetMind](https://github.com/Djordje3002/FleetMind) |
-| [Casebook ↗](https://djordje3002.github.io/Casebook/) | Preview the review console. Run Python locally to draft and approve replies. | [Casebook](https://github.com/Djordje3002/Casebook) |
 
 ### 04 — iOS & Mobile
 
