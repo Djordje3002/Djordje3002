@@ -89,21 +89,23 @@ Adjust wake time, sleep and coffee intake in a SwiftUI demo that uses an on-devi
 
 ### 03 — Creative Development & 3D
 
-Explore **31 live demos** on GitHub Pages. Each project links to its public repository.
+Explore **33 live demos** on GitHub Pages. Each project links to its public repository.
 
 #### Portfolios & interactive spaces
 
 | Live demo | Try this | Repository |
 |---|---|---|
-| [Daydesk ↗](https://djordje3002.github.io/Daydesk/) | Open the laptop, turn the notebook pages or draw on the sketchpad. | [Daydesk](https://github.com/Djordje3002/Daydesk) |
-| [Kai Voss ↗](https://djordje3002.github.io/KaiVoss/) | Scatter the portrait, scroll into the laptop and inject a latency spike in **Relay**. | [KaiVoss](https://github.com/Djordje3002/KaiVoss) |
+| [Daydesk ↗](https://djordje3002.github.io/Daydesk/) | Edit a note on the phone, then find it in the notebook and on the laptop. | [Daydesk](https://github.com/Djordje3002/Daydesk) |
+| [Kai Voss ↗](https://djordje3002.github.io/KaiVoss/) | Scroll through the laptop, try **Relay** and tilt the three orbital paths. | [KaiVoss](https://github.com/Djordje3002/KaiVoss) |
 | [Stillrift ↗](https://djordje3002.github.io/Stillrift/) | Use **Preview without camera** and watch the walls shift around the door. | [Stillrift](https://github.com/Djordje3002/Stillrift) |
-| [Flurry Christmas ↗](https://djordje3002.github.io/FlurryChristmas/) | Guide Pip through the snow and make a shareable holiday card. | [FlurryChristmas](https://github.com/Djordje3002/FlurryChristmas) |
+| [Flurry Christmas ↗](https://djordje3002.github.io/FlurryChristmas/) | Start **Starfall Run**, dodge gifts and jump over logs on Pip’s sled. | [FlurryChristmas](https://github.com/Djordje3002/FlurryChristmas) |
 
 #### Nature, space & visual storytelling
 
 | Live demo | Try this | Repository |
 |---|---|---|
+| [Kaze ↗](https://djordje3002.github.io/KazeScroll/) | Follow a crane through four seasons and release a lantern on the winter lake. | [KazeScroll](https://github.com/Djordje3002/KazeScroll) |
+| [Aristotle · The Lyceum ↗](https://djordje3002.github.io/Aristotle3D/) | Draw a ring of light over the portrait and open the **Logic** lesson. | [Aristotle3D](https://github.com/Djordje3002/Aristotle3D) |
 | [Vespera ↗](https://djordje3002.github.io/VesperaOrbit/) | Tilt Aurelia’s rings edge-on, then press **F** for a clear view. | [VesperaOrbit](https://github.com/Djordje3002/VesperaOrbit) |
 | [Herbarium in Motion ↗](https://djordje3002.github.io/HerbariumInMotion/) | Drag the flower, adjust **Bloom** and replay each of the three studies. | [HerbariumInMotion](https://github.com/Djordje3002/HerbariumInMotion) |
 | [Solmara ↗](https://djordje3002.github.io/Solmara/) | Spin the brass rings at noon and trace a constellation at night. | [Solmara](https://github.com/Djordje3002/Solmara) |
