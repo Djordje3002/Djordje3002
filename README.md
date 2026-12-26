@@ -89,7 +89,34 @@ Adjust wake time, sleep and coffee intake in a SwiftUI demo that uses an on-devi
 
 ### 03 — Creative Development & 3D
 
-Explore **19 live demos** on GitHub Pages. Each project links to its public repository.
+Explore **31 live demos** on GitHub Pages. Each project links to its public repository.
+
+#### Portfolios & interactive spaces
+
+| Live demo | Try this | Repository |
+|---|---|---|
+| [Daydesk ↗](https://djordje3002.github.io/Daydesk/) | Open the laptop, turn the notebook pages or draw on the sketchpad. | [Daydesk](https://github.com/Djordje3002/Daydesk) |
+| [Kai Voss ↗](https://djordje3002.github.io/KaiVoss/) | Scatter the portrait, scroll into the laptop and inject a latency spike in **Relay**. | [KaiVoss](https://github.com/Djordje3002/KaiVoss) |
+| [Stillrift ↗](https://djordje3002.github.io/Stillrift/) | Use **Preview without camera** and watch the walls shift around the door. | [Stillrift](https://github.com/Djordje3002/Stillrift) |
+| [Flurry Christmas ↗](https://djordje3002.github.io/FlurryChristmas/) | Guide Pip through the snow and make a shareable holiday card. | [FlurryChristmas](https://github.com/Djordje3002/FlurryChristmas) |
+
+#### Nature, space & visual storytelling
+
+| Live demo | Try this | Repository |
+|---|---|---|
+| [Vespera ↗](https://djordje3002.github.io/VesperaOrbit/) | Tilt Aurelia’s rings edge-on, then press **F** for a clear view. | [VesperaOrbit](https://github.com/Djordje3002/VesperaOrbit) |
+| [Herbarium in Motion ↗](https://djordje3002.github.io/HerbariumInMotion/) | Drag the flower, adjust **Bloom** and replay each of the three studies. | [HerbariumInMotion](https://github.com/Djordje3002/HerbariumInMotion) |
+| [Solmara ↗](https://djordje3002.github.io/Solmara/) | Spin the brass rings at noon and trace a constellation at night. | [Solmara](https://github.com/Djordje3002/Solmara) |
+
+#### Product studies & menus
+
+| Live demo | Try this | Repository |
+|---|---|---|
+| [Forma 35 ↗](https://djordje3002.github.io/Forma35/) | Pull the lens apart in **Anatomy**, then save a studio shot. | [Forma35](https://github.com/Djordje3002/Forma35) |
+| [ORVANE ↗](https://djordje3002.github.io/Orvane3D/) | Change the dial finish and separate the watch in **Anatomy**. | [Orvane3D](https://github.com/Djordje3002/Orvane3D) |
+| [Vellaro Atelier ↗](https://djordje3002.github.io/VellaroAtelier/) | Choose a jacket, separate its panels and add a monogram. | [VellaroAtelier](https://github.com/Djordje3002/VellaroAtelier) |
+| [Giro Pizzeria ↗](https://djordje3002.github.io/GiroPizzeria/) | Flick through six pizzas and watch the ingredients follow the selected recipe. | [GiroPizzeria](https://github.com/Djordje3002/GiroPizzeria) |
+| [Senko Sushi ↗](https://djordje3002.github.io/SenkoSushi/) | Swipe between six dishes and select a plate for tasting notes. | [SenkoSushi](https://github.com/Djordje3002/SenkoSushi) |
 
 #### Interactive simulations
 
