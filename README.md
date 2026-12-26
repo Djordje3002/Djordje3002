@@ -89,12 +89,13 @@ Adjust wake time, sleep and coffee intake in a SwiftUI demo that uses an on-devi
 
 ### 03 — Creative Development & 3D
 
-Explore **18 live demos** on GitHub Pages. Each project links to its public repository.
+Explore **19 live demos** on GitHub Pages. Each project links to its public repository.
 
 #### Interactive simulations
 
 | Live demo | Try this | Repository |
 |---|---|---|
+| [Skyhaven Airport ↗](https://djordje3002.github.io/Skyhaven-Demo/) | Follow flight **SH 218** or track a suitcase from check-in to belt 03. | [Skyhaven-Demo](https://github.com/Djordje3002/Skyhaven-Demo) |
 | [Northstack ↗](https://djordje3002.github.io/Northstack-Demo/) | Trace a network packet or simulate a switch to backup generators. | [Northstack-Demo](https://github.com/Djordje3002/Northstack-Demo) |
 | [Acreon ↗](https://djordje3002.github.io/Acreon3D/) | Compare crop yields across nine fields, then start irrigation. | [Acreon3D](https://github.com/Djordje3002/Acreon3D) |
 | [ParcelRun ↗](https://djordje3002.github.io/ParcelRun-Demo/) | Track **PR-2048** from the factory to a doorstep in Denver. | [ParcelRun-Demo](https://github.com/Djordje3002/ParcelRun-Demo) |
