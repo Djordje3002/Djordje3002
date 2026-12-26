@@ -96,7 +96,7 @@ Explore **33 live demos** on GitHub Pages. Each project links to its public repo
 | Live demo | Try this | Repository |
 |---|---|---|
 | [Daydesk ↗](https://djordje3002.github.io/Daydesk/) | Edit a note on the phone, then find it in the notebook and on the laptop. | [Daydesk](https://github.com/Djordje3002/Daydesk) |
-| [Kai Voss ↗](https://djordje3002.github.io/KaiVoss/) | Scroll through the laptop, try **Relay** and tilt the three orbital paths. | [KaiVoss](https://github.com/Djordje3002/KaiVoss) |
+| [Nico Vale ↗](https://djordje3002.github.io/KaiVoss/) | Scroll through the laptop, try **Relay** and tilt the three orbital paths. | [KaiVoss](https://github.com/Djordje3002/KaiVoss) |
 | [Stillrift ↗](https://djordje3002.github.io/Stillrift/) | Use **Preview without camera** and watch the walls shift around the door. | [Stillrift](https://github.com/Djordje3002/Stillrift) |
 | [Flurry Christmas ↗](https://djordje3002.github.io/FlurryChristmas/) | Start **Starfall Run**, dodge gifts and jump over logs on Pip’s sled. | [FlurryChristmas](https://github.com/Djordje3002/FlurryChristmas) |
 
