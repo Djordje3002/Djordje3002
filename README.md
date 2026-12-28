@@ -4,7 +4,7 @@
 
 I’m Djordje, a developer in Serbia. I build tools that show how they reached a decision, web apps that handle long-running jobs, and native iOS experiences.
 
-[Selected work](#selected-work) · [Live 3D demos](#03--creative-development--3d) · [Learning resources](#learning-resources)
+[Selected work](#selected-work) · [3D projects & website designs](#03--creative-development--3d) · [Learning resources](#learning-resources)
 
 [LinkedIn](https://www.linkedin.com/in/djordjekartaljevic/) · [Vasiona](https://vasiona.it.com) · [LoveGift](https://lovegift.love/) · [All public repositories](https://github.com/Djordje3002?tab=repositories&type=public)
 
@@ -89,7 +89,7 @@ Adjust wake time, sleep and coffee intake in a SwiftUI demo that uses an on-devi
 
 ### 03 — Creative Development & 3D
 
-Explore **33 live demos** on GitHub Pages. Each project links to its public repository.
+Explore **39 live demos** on GitHub Pages, from 3D configurators to restaurant websites. Each row includes the source code and one thing to try.
 
 #### Portfolios & interactive spaces
 
@@ -110,13 +110,24 @@ Explore **33 live demos** on GitHub Pages. Each project links to its public repo
 | [Herbarium in Motion ↗](https://djordje3002.github.io/HerbariumInMotion/) | Drag the flower, adjust **Bloom** and replay each of the three studies. | [HerbariumInMotion](https://github.com/Djordje3002/HerbariumInMotion) |
 | [Solmara ↗](https://djordje3002.github.io/Solmara/) | Spin the brass rings at noon and trace a constellation at night. | [Solmara](https://github.com/Djordje3002/Solmara) |
 
-#### Product studies & menus
+#### 3D product studies
 
 | Live demo | Try this | Repository |
 |---|---|---|
+| [Strada · Veloce GT ↗](https://djordje3002.github.io/StradaGT/) | Choose a paint finish and wheels, then hold the accelerator in **Night drive**. | [StradaGT](https://github.com/Djordje3002/StradaGT) |
+| [Roque · Chess in Motion ↗](https://djordje3002.github.io/RoqueChess/) | Follow the knight’s jump, then orbit the board as the Ruy Lopez opening plays. | [RoqueChess](https://github.com/Djordje3002/RoqueChess) |
 | [Forma 35 ↗](https://djordje3002.github.io/Forma35/) | Pull the lens apart in **Anatomy**, then save a studio shot. | [Forma35](https://github.com/Djordje3002/Forma35) |
 | [ORVANE ↗](https://djordje3002.github.io/Orvane3D/) | Change the dial finish and separate the watch in **Anatomy**. | [Orvane3D](https://github.com/Djordje3002/Orvane3D) |
 | [Vellaro Atelier ↗](https://djordje3002.github.io/VellaroAtelier/) | Choose a jacket, separate its panels and add a monogram. | [VellaroAtelier](https://github.com/Djordje3002/VellaroAtelier) |
+
+#### Restaurant websites
+
+| Live demo | Try this | Repository |
+|---|---|---|
+| [Disco Pizza ↗](https://djordje3002.github.io/DiscoPizza/) | Spin the turntable, then pick a different recipe for each quarter in the **Slice Mixer**. | [DiscoPizza](https://github.com/Djordje3002/DiscoPizza) |
+| [Razzo Pizza Club ↗](https://djordje3002.github.io/RazzoPizza/) | Open the 3D box, then spin the wheel and add the winning pizza to your bag. | [RazzoPizza](https://github.com/Djordje3002/RazzoPizza) |
+| [Fetta Pizza ↗](https://djordje3002.github.io/FettaPizza/) | Pair Diavola with Pistacchio in **Half & Half** and watch the two sides slide together. | [FettaPizza](https://github.com/Djordje3002/FettaPizza) |
+| [Ritmo Pizza Club ↗](https://djordje3002.github.io/RitmoPizza/) | Scroll to split a pizza into eight slices and watch it land in a checkered box. | [RitmoPizza](https://github.com/Djordje3002/RitmoPizza) |
 | [Giro Pizzeria ↗](https://djordje3002.github.io/GiroPizzeria/) | Flick through six pizzas and watch the ingredients follow the selected recipe. | [GiroPizzeria](https://github.com/Djordje3002/GiroPizzeria) |
 | [Senko Sushi ↗](https://djordje3002.github.io/SenkoSushi/) | Swipe between six dishes and select a plate for tasting notes. | [SenkoSushi](https://github.com/Djordje3002/SenkoSushi) |
 
