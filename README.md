@@ -4,7 +4,7 @@
 
 I’m Djordje, a developer in Serbia. I build tools that show how they reached a decision, web apps that handle long-running jobs, and native iOS experiences.
 
-[Selected work](#selected-work) · [3D projects & website designs](#03--creative-development--3d) · [Learning resources](#learning-resources)
+[Selected work](#selected-work) · [3D projects & website designs](#03--creative-development--3d) · [Web Games](#04--web-games) · [Learning resources](#learning-resources)
 
 [LinkedIn](https://www.linkedin.com/in/djordjekartaljevic/) · [Vasiona](https://vasiona.it.com) · [LoveGift](https://lovegift.love/) · [All public repositories](https://github.com/Djordje3002?tab=repositories&type=public)
 
@@ -89,7 +89,7 @@ Adjust wake time, sleep and coffee intake in a SwiftUI demo that uses an on-devi
 
 ### 03 — Creative Development & 3D
 
-Explore **39 live demos** on GitHub Pages, from 3D configurators to restaurant websites. Each row includes the source code and one thing to try.
+Explore **43 live demos** on GitHub Pages, from 3D configurators to restaurant websites. Each row includes the source code and one thing to try.
 
 #### Portfolios & interactive spaces
 
@@ -98,7 +98,7 @@ Explore **39 live demos** on GitHub Pages, from 3D configurators to restaurant w
 | [Daydesk ↗](https://djordje3002.github.io/Daydesk/) | Edit a note on the phone, then find it in the notebook and on the laptop. | [Daydesk](https://github.com/Djordje3002/Daydesk) |
 | [Nico Vale ↗](https://djordje3002.github.io/KaiVoss/) | Scroll through the laptop, try **Relay** and tilt the three orbital paths. | [KaiVoss](https://github.com/Djordje3002/KaiVoss) |
 | [Stillrift ↗](https://djordje3002.github.io/Stillrift/) | Use **Preview without camera** and watch the walls shift around the door. | [Stillrift](https://github.com/Djordje3002/Stillrift) |
-| [Flurry Christmas ↗](https://djordje3002.github.io/FlurryChristmas/) | Start **Starfall Run**, dodge gifts and jump over logs on Pip’s sled. | [FlurryChristmas](https://github.com/Djordje3002/FlurryChristmas) |
+| [Flurry Christmas ↗](https://djordje3002.github.io/FlurryChristmas/) | Dress up Pip, then choose **Make a card** to share a snowy greeting. | [FlurryChristmas](https://github.com/Djordje3002/FlurryChristmas) |
 
 #### Nature, space & visual storytelling
 
@@ -114,16 +114,18 @@ Explore **39 live demos** on GitHub Pages, from 3D configurators to restaurant w
 
 | Live demo | Try this | Repository |
 |---|---|---|
+| [Asterion · Arc One ↗](https://djordje3002.github.io/Asterion/) | Drag the red divider from blueprint to steel, then watch the case come apart in **Assembly**. | [Asterion](https://github.com/Djordje3002/Asterion) |
 | [Strada · Veloce GT ↗](https://djordje3002.github.io/StradaGT/) | Choose a paint finish and wheels, then hold the accelerator in **Night drive**. | [StradaGT](https://github.com/Djordje3002/StradaGT) |
 | [Roque · Chess in Motion ↗](https://djordje3002.github.io/RoqueChess/) | Follow the knight’s jump, then orbit the board as the Ruy Lopez opening plays. | [RoqueChess](https://github.com/Djordje3002/RoqueChess) |
 | [Forma 35 ↗](https://djordje3002.github.io/Forma35/) | Pull the lens apart in **Anatomy**, then save a studio shot. | [Forma35](https://github.com/Djordje3002/Forma35) |
 | [ORVANE ↗](https://djordje3002.github.io/Orvane3D/) | Change the dial finish and separate the watch in **Anatomy**. | [Orvane3D](https://github.com/Djordje3002/Orvane3D) |
 | [Vellaro Atelier ↗](https://djordje3002.github.io/VellaroAtelier/) | Choose a jacket, separate its panels and add a monogram. | [VellaroAtelier](https://github.com/Djordje3002/VellaroAtelier) |
 
-#### Restaurant websites
+#### Restaurants & coffee
 
 | Live demo | Try this | Repository |
 |---|---|---|
+| [Sova Coffee ↗](https://djordje3002.github.io/SovaCoffee/) | Turn the coffee bag, switch origins and follow the beans from grinder to cup. | [SovaCoffee](https://github.com/Djordje3002/SovaCoffee) |
 | [Disco Pizza ↗](https://djordje3002.github.io/DiscoPizza/) | Spin the turntable, then pick a different recipe for each quarter in the **Slice Mixer**. | [DiscoPizza](https://github.com/Djordje3002/DiscoPizza) |
 | [Razzo Pizza Club ↗](https://djordje3002.github.io/RazzoPizza/) | Open the 3D box, then spin the wheel and add the winning pizza to your bag. | [RazzoPizza](https://github.com/Djordje3002/RazzoPizza) |
 | [Fetta Pizza ↗](https://djordje3002.github.io/FettaPizza/) | Pair Diavola with Pistacchio in **Half & Half** and watch the two sides slide together. | [FettaPizza](https://github.com/Djordje3002/FettaPizza) |
@@ -135,6 +137,7 @@ Explore **39 live demos** on GitHub Pages, from 3D configurators to restaurant w
 
 | Live demo | Try this | Repository |
 |---|---|---|
+| [TerrainLab ↗](https://djordje3002.github.io/TerrainLab/) | Rotate the terrain to compare a reconstructed ridge with the measured elevation. | [TerrainLab](https://github.com/Djordje3002/TerrainLab) |
 | [Skyhaven Airport ↗](https://djordje3002.github.io/Skyhaven-Demo/) | Follow flight **SH 218** or track a suitcase from check-in to belt 03. | [Skyhaven-Demo](https://github.com/Djordje3002/Skyhaven-Demo) |
 | [Northstack ↗](https://djordje3002.github.io/Northstack-Demo/) | Trace a network packet or simulate a switch to backup generators. | [Northstack-Demo](https://github.com/Djordje3002/Northstack-Demo) |
 | [Acreon ↗](https://djordje3002.github.io/Acreon3D/) | Compare crop yields across nine fields, then start irrigation. | [Acreon3D](https://github.com/Djordje3002/Acreon3D) |
@@ -146,6 +149,7 @@ Explore **39 live demos** on GitHub Pages, from 3D configurators to restaurant w
 
 | Live demo | Try this | Repository |
 |---|---|---|
+| [Villa Sadaf ↗](https://djordje3002.github.io/VillaSadaf/) | Slide from golden hour to blue hour, then follow the tour through the bronze arch to the pool. | [VillaSadaf](https://github.com/Djordje3002/VillaSadaf) |
 | [Villa Sola ↗](https://djordje3002.github.io/Villa3D/) | Open the glass façade and follow the five-stop tour to the pool. | [Villa3D](https://github.com/Djordje3002/Villa3D) |
 | [Lunara Kej ↗](https://djordje3002.github.io/Lunara3D/) | Select a floor and step inside a Belgrade apartment. The controls are in Serbian. | [Lunara3D](https://github.com/Djordje3002/Lunara3D) |
 | [Arden ↗](https://djordje3002.github.io/Arden/) | Scrub through 240 days as a line drawing becomes a finished villa. | [Arden](https://github.com/Djordje3002/Arden) |
@@ -165,15 +169,24 @@ Explore **39 live demos** on GitHub Pages, from 3D configurators to restaurant w
 | [Voltpath ↗](https://djordje3002.github.io/Voltpath/) | Change the refund amount to see when finance approval is required. | [Voltpath](https://github.com/Djordje3002/Voltpath) |
 | [Rillway ↗](https://djordje3002.github.io/Fluxline/) | Play the 52-second reel or jump between eight chapters of a late-night repair. | [Fluxline](https://github.com/Djordje3002/Fluxline) |
 
-### 04 — iOS & Mobile
+### 04 — Web Games
+
+| Play in browser | Challenge | Repository |
+|---|---|---|
+| [Velora · Passo Verde ↗](https://djordje3002.github.io/Velora/) | Beat your best time on 3.6 km of wet alpine roads. Lift off the accelerator before tight bends and watch for oncoming traffic. | [Velora](https://github.com/Djordje3002/Velora) |
+| [Starfall Run ↗](https://djordje3002.github.io/FlurryChristmas/) | Outrun Santa on Pip’s sled. Jump from a turquoise ramp and spin in midair to unlock the ice bridge. | [FlurryChristmas](https://github.com/Djordje3002/FlurryChristmas) |
+
+**In development** · [Apex Riviera](https://github.com/Djordje3002/ApexRiviera) — Race seven rivals around a 3.19 km coastal street circuit at sunset.
+
+### 05 — iOS & Mobile
 
 [TihiHeroj](https://github.com/Djordje3002/TihiHeroj) · [OutZone](https://github.com/Djordje3002/OutZone) · [Fitness](https://github.com/Djordje3002/FitnessIOSApp) · [StreetBeast](https://github.com/Djordje3002/StreetBeast) · [BetterRest](https://github.com/Djordje3002/BetterRestIOS) · [MapKit explorer](https://github.com/Djordje3002/MapAppSwift) · [Booking UI](https://github.com/Djordje3002/AirBNB-Clone) · [Social feed](https://github.com/Djordje3002/InstagramTutorial)
 
-### 05 — Full-Stack Products
+### 06 — Full-Stack Products
 
 [LoveGift](https://lovegift.love/) · [TripMate case study](https://github.com/Djordje3002/TripMate) · [Audiobook Pipeline](https://github.com/Djordje3002/audiobook_pipeline)
 
-### 06 — Databases & Data Engineering
+### 07 — Databases & Data Engineering
 
 [SQL learning projects](https://github.com/Djordje3002/database-sql-learning) · [SwiftingIO seed data](https://github.com/Djordje3002/SwiftingIO-JSON)
 
