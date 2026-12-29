@@ -89,7 +89,7 @@ Adjust wake time, sleep and coffee intake in a SwiftUI demo that uses an on-devi
 
 ### 03 — Creative Development & 3D
 
-Explore **43 live demos** on GitHub Pages, from 3D configurators to restaurant websites. Each row includes the source code and one thing to try.
+Explore **42 live demos** on GitHub Pages, from 3D configurators to restaurant websites. Each row includes the source code and one thing to try.
 
 #### Portfolios & interactive spaces
 
@@ -106,7 +106,6 @@ Explore **43 live demos** on GitHub Pages, from 3D configurators to restaurant w
 |---|---|---|
 | [Kaze ↗](https://djordje3002.github.io/KazeScroll/) | Follow a crane through four seasons and release a lantern on the winter lake. | [KazeScroll](https://github.com/Djordje3002/KazeScroll) |
 | [Aristotle · The Lyceum ↗](https://djordje3002.github.io/Aristotle3D/) | Draw a ring of light over the portrait and open the **Logic** lesson. | [Aristotle3D](https://github.com/Djordje3002/Aristotle3D) |
-| [Vespera ↗](https://djordje3002.github.io/VesperaOrbit/) | Tilt Aurelia’s rings edge-on, then press **F** for a clear view. | [VesperaOrbit](https://github.com/Djordje3002/VesperaOrbit) |
 | [Herbarium in Motion ↗](https://djordje3002.github.io/HerbariumInMotion/) | Drag the flower, adjust **Bloom** and replay each of the three studies. | [HerbariumInMotion](https://github.com/Djordje3002/HerbariumInMotion) |
 | [Solmara ↗](https://djordje3002.github.io/Solmara/) | Spin the brass rings at noon and trace a constellation at night. | [Solmara](https://github.com/Djordje3002/Solmara) |
 
